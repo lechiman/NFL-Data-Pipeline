@@ -1,2 +1,0 @@
-"""Worker utilities package."""
-
