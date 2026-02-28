@@ -1,0 +1,37 @@
+{
+  "season": 2024,
+  "start_week": 1,
+  "end_week": 3,
+  "results": {
+    "WR": {
+      "n_samples": 336,
+      "group_a_control": {
+        "mae": 28.29,
+        "rmse": 36.13,
+        "r2": -0.1084,
+        "accuracy_within": {
+          "10": 25.297619047619047,
+          "20": 41.964285714285715,
+          "30": 61.30952380952381
+        }
+      },
+      "group_b_treatment": {
+        "mae": 28.35,
+        "rmse": 36.16,
+        "r2": -0.1106,
+        "accuracy_within": {
+          "10": 26.190476190476193,
+          "20": 42.55952380952381,
+          "30": 61.011904761904766
+        }
+      },
+      "improvement": {
+        "mae": -0.23,
+        "rmse": -0.1,
+        "r2": -2.01
+      },
+      "has_vegas_count": 328,
+      "has_weather_count": 336
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "position": "RB",
+  "model_type": "ridge",
+  "target": "yards",
+  "trained_at": "2025-10-22T12:48:42.397245",
+  "train_mae": 22.24963279592564,
+  "train_rmse": 29.443915697054056,
+  "train_r2": 0.41645342326830836,
+  "cv_mae": 23.157714483154933,
+  "cv_rmse": 30.76342746489006,
+  "feature_columns": [
+    "is_home",
+    "rolling_3_carries_mean",
+    "rolling_3_rush_yards_mean",
+    "rolling_3_rush_td_mean",
+    "rolling_3_targets_mean",
+    "rolling_3_receptions_mean",
+    "rolling_5_carries_mean",
+    "rolling_5_rush_yards_mean",
+    "rolling_5_fantasy_mean",
+    "opponent_dvp_yards",
+    "opponent_dvp_fantasy",
+    "team_pace",
+    "team_pass_rate",
+    "opp_team_pace",
+    "implied_plays",
+    "avg_snap_share",
+    "spread",
+    "over_under",
+    "implied_total",
+    "opponent_implied_total",
+    "wind_speed",
+    "temperature",
+    "is_dome",
+    "is_precipitation"
+  ],
+  "hyperparameters": {
+    "alpha": 1.0
+  },
+  "n_train_samples": 770
+}

@@ -1,0 +1,65 @@
+# Cursor AI Rules for Sports Analytics Demo2
+
+## Documentation Guidelines
+
+### ❌ DO NOT CREATE:
+
+- **Repetitive summary/changelog files** like:
+  - `*_SUMMARY.md`
+  - `*_COMPLETE.md`
+  - `*_IMPLEMENTATION.md`
+  - Files that just document what changes were made unless truly critical
+- **Duplicate documentation** when existing docs cover the same topic
+- **Temporary migration guides** (like "SWITCH_TO_X.md")
+- **Version-specific setup guides** when they can be merged into existing docs
+
+### ✅ DO CREATE/UPDATE:
+
+- **Update existing documentation** instead of creating new files
+- Add to `README.md` for major feature additions
+- Update `DATABASE_SCHEMA.md` for schema changes
+- Update `DEPLOYMENT.md` for deployment-related changes
+- Keep provider-specific guides (like `ESPN_PROVIDER_README.md`) for API references
+
+### Logging Guidelines
+
+### ❌ DO NOT CREATE:
+
+- Numbered log files (e.g., `etl_output2.log`, `etl_output3.log`)
+- Suffixed log files (e.g., `api_server_final.log`, `api_server_fixed.log`)
+
+### ✅ DO:
+
+- Use single, consistent log file names per service
+- Let log rotation handle old logs if needed
+- Store logs in dedicated `logs/` directories when possible
+
+## General Principles
+
+1. **Consolidate, don't proliferate** - Update existing docs rather than creating new ones
+2. **Keep it maintainable** - Fewer files = easier to maintain
+3. **Important changes only** - Only create new documentation for truly significant architectural changes
+4. **Use git history** - Detailed change logs belong in git commits, not separate files
+5. **Be practical** - Ask "Will this file still be useful in 3 months?" before creating it
+
+## Examples
+
+### Bad ❌
+
+```
+Created: BETTING_PROPS_FEATURE_SUMMARY.md
+Created: ESPN_SWITCH_COMPLETE.md
+Created: TEAMS_FEATURE_SUMMARY.md
+```
+
+### Good ✅
+
+```
+Updated: README.md (added betting props section)
+Updated: ESPN_PROVIDER_README.md (clarified rate limits)
+Git commit: "feat: add betting props with comprehensive prop types"
+```
+
+---
+
+When in doubt, update existing documentation rather than creating a new file.
